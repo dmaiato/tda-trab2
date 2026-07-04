@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "social-app",
+    "slug": "social-app",
+    "scheme": "socialapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ]
+  }
+}
